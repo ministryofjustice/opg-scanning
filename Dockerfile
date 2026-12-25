@@ -14,7 +14,7 @@ COPY main.go .
 
 RUN CGO_ENABLED=1 go build -a -installsuffix cgo -o /go/bin/opg-scanning .
 
-FROM alpine:3@sha256:a2d49ea686c2adfe3c992e47dc3b5e7fa6e6b5055609400dc2acaeb241c829f4
+FROM alpine:3@sha256:deacde40308b959536d03736c06b3d40e090189155a25fe244ec5c606cf9dc2e
 
 RUN apk update && \
     apk add libxml2-dev && \
